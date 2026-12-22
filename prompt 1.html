@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuickFix Mobiles</title>
+<style>
+/* EDIT ZONE 1: COLOURS AND FONTS */
+:root {
+  --main-color: #1E3A8A;
+  --background-color: #F1F5F9;
+  --accent-color: #C2410C;
+  --text-color: #1F2937;
+  --heading-font: "Trebuchet MS", sans-serif;
+  --body-font: Verdana, sans-serif;
+  --corner: 12px;
+
+  /* EDIT ZONE 2: ANIMATION */
+  --fade-time: 0.8s;
+  --fade-distance: 40px;
+  --hover-time: 0.3s;
+  --hover-lift: -8px;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth;scroll-padding-top:1rem}
+body {margin:0;background:var(--background-color);color:var(--text-color);font-family:var(--body-font);line-height:1.6}
+h1,h2,h3 {font-family:var(--heading-font);line-height:1.2;margin:0 0 .7rem}
+h1 {font-size:clamp(2.4rem,6vw,4.8rem)}
+h2 {font-size:clamp(1.8rem,4vw,2.6rem);color:var(--main-color)}
+p {margin:.4rem 0 1rem}
+a {color:var(--main-color)}
+header {background:var(--main-color);color:white;padding:1rem 5%}
+.header-inner {max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.brand {font-family:var(--heading-font);font-weight:bold;font-size:1.6rem;color:white;text-decoration:none}
+nav {display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+nav a {color:white;text-decoration:none;font-size:.9rem}
+nav a:hover,nav a:focus-visible {text-decoration:underline}
+section {padding:3.5rem 5%}
+.inner {max-width:1100px;margin:auto}
+.hero {background:var(--main-color);color:white;padding:5rem 5%}
+.hero h2 {color:white}
+.hero-layout {display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.hero-copy {flex:1 1 360px}
+.hero-emoji {font-size:clamp(5rem,15vw,10rem);text-align:center;flex:1 1 150px}
+.btn {display:inline-block;background:var(--accent-color);color:white;text-decoration:none;padding:.8rem 1.2rem;border-radius:var(--corner);font-weight:bold}
+.btn:hover {text-decoration:underline}
+.cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
+.card {background:white;border-radius:var(--corner);padding:1.4rem;box-shadow:0 3px 12px #1F293914;transition:transform var(--hover-time)}
+.card:hover {transform:translateY(var(--hover-lift))}
+.card .emoji {font-size:2.3rem}
+.price {color:var(--main-color);font-weight:bold}
+.status {display:inline-block;background:var(--accent-color);color:white;padding:.35rem .8rem;border-radius:var(--corner);font-weight:bold}
+.alt {background:white}
+details {background:white;border:1px solid var(--main-color);border-radius:var(--corner);padding:1rem;margin:.7rem 0}
+summary {cursor:pointer;font-weight:bold;color:var(--main-color)}
+footer {background:var(--main-color);color:white;text-align:center;padding:1.5rem}
+.reveal {opacity:0;transform:translateY(var(--fade-distance));transition:opacity var(--fade-time),transform var(--fade-time)}
+.reveal.visible {opacity:1;transform:translateY(0)}
+:focus-visible {outline:3px solid var(--accent-color);outline-offset:4px}
+@media(max-width:600px){section{padding:2.5rem 5%}.hero{padding:3rem 5%}nav{gap:.5rem .8rem}.hero-emoji{font-size:5rem}.cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<!-- HEADER AND NAVIGATION -->
+<header><div class="header-inner"><a class="brand" href="#home">📱 QuickFix Mobiles</a><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#testimonials">Testimonials</a><a href="#clients">Clients</a><a href="#hours">Hours</a><a href="#faq">FAQ</a><a href="#contact">Contact Us</a></nav></div></header>
+<!-- HERO SECTION -->
+<section class="hero" id="home"><div class="inner hero-layout"><div class="hero-copy"><h1>Your phone, fixed the same day</h1><p>QuickFix Mobiles · Mobile repair for students and families nearby.</p><a class="btn" href="#services">See Our Services</a></div><div class="hero-emoji" aria-hidden="true">📱🛠️</div></div></section>
+<!-- ABOUT US SECTION -->
+<section id="about" class="reveal"><div class="inner"><h2>About Us</h2><p>QuickFix Mobiles is an imaginary mobile repair shop. Explore our repair services and opening hours below.</p></div></section>
+<!-- SERVICES SECTION -->
+<section id="services" class="alt reveal"><div class="inner"><h2>Our Services</h2><div class="cards">
+<article class="card"><div class="emoji">📱</div><h3>Screen replacement</h3><span class="price">Rs. 1500</span></article>
+<article class="card"><div class="emoji">🔋</div><h3>Battery change</h3><span class="price">Rs. 800</span></article>
+<article class="card"><div class="emoji">🔌</div><h3>Charging port repair</h3><span class="price">Rs. 500</span></article>
+<article class="card"><div class="emoji">💻</div><h3>Software update</h3><span class="price">Rs. 300</span></article>
+</div></div></section>
+<!-- PROJECTS SECTION -->
+<section id="projects" class="reveal"><div class="inner"><h2>Projects</h2><p>Add details here</p></div></section>
+<!-- TESTIMONIALS SECTION -->
+<section id="testimonials" class="alt reveal"><div class="inner"><h2>Testimonials</h2><p>Add details here</p></div></section>
+<!-- CLIENTS SECTION -->
+<section id="clients" class="reveal"><div class="inner"><h2>Clients</h2><p>Add details here</p></div></section>
+<!-- OPENING HOURS SECTION -->
+<section id="hours" class="alt reveal"><div class="inner"><h2>Opening Hours</h2><p>Open every day, 10 AM to 8 PM.</p><span id="status" class="status" role="status">Checking hours…</span><p>Based on your device's local time.</p></div></section>
+<!-- FAQ SECTION -->
+<section id="faq" class="reveal"><div class="inner"><h2>Frequently Asked Questions</h2>
+<details><summary>What time do you open?</summary><p>We open every day at 10 AM.</p></details>
+<details><summary>How much is a battery change?</summary><p>Battery change costs Rs. 800.</p></details>
+<details><summary>How can I visit the shop?</summary><p>Add details here</p></details>
+</div></section>
+<!-- CONTACT US SECTION -->
+<section id="contact" class="alt reveal"><div class="inner"><h2>Contact Us</h2><p>Shop address: Add details here</p><p>Phone: Add details here</p><p>Open every day, 10 AM to 8 PM.</p></div></section>
+<!-- FOOTER SECTION -->
+<footer>© QuickFix Mobiles · Imaginary mobile repair shop</footer>
+<script>
+// EDIT ZONE 3: SETTINGS
+const FADE_START = 0.2;
+const OPEN_HOUR = 10;
+const CLOSE_HOUR = 20;
+
+function updateStatus() {
+  const hour = new Date().getHours();
+  document.getElementById('status').textContent = hour >= OPEN_HOUR && hour < CLOSE_HOUR ? 'Open now' : 'Closed';
+}
+updateStatus();
+setInterval(updateStatus, 60000);
+const sections = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold: FADE_START});
+  sections.forEach(section => observer.observe(section));
+} else {
+  sections.forEach(section => section.classList.add('visible'));
+}
+</script>
+</body>
+</html>
